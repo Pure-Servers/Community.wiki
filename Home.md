@@ -1,1 +1,2 @@
-Welcome to the Community wiki!
+Welcome to the Pure servers wiki!
+Here you can find information and tips about multiple elements from the servers, such as the rules, custom enchantment infos, and so on...
